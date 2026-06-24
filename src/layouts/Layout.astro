@@ -111,6 +111,13 @@ const siteLang = siteConfig.lang.replace('_', '-')
 
 		<style define:vars={{ configHue }}></style>  <!-- defines global css variables. This will be applied to <html> <body> and some other elements idk why -->
 
+		<!-- JSDelivr源（可能更新不及时） -->
+		<!-- 引入《蔚蓝档案》风格点击特效 -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/VanillaNahida/BA-Spark-Cursor/ba-spark/spark.css">
+		<canvas id="sparkCanvas"></canvas>
+		<script src="https://cdn.jsdelivr.net/gh/VanillaNahida/BA-Spark-Cursor/ba-spark/spark.js" defer></script>
+		<!-- 引入《蔚蓝档案》风格鼠标指针 -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/VanillaNahida/BA-Spark-Cursor/BlueArchiveCursor/cursor.css">
 	</head>
 	<body class=" min-h-screen transition " class:list={[{"is-home": isHomePage, "enable-banner": enableBanner}]}>
 		<ConfigCarrier></ConfigCarrier>
