@@ -1,3 +1,13 @@
+---
+title: QYYZ 全站渗透测试详细总结（按端口）
+tags: [ "安全", "渗透测试" ]
+published: 2026-12-02
+description: "QYYZ 全站渗透测试详细总结（按端口）"
+category: 安全
+draft: false
+image: ""
+---
+
 # QYYZ 全站渗透测试详细总结（按端口）
 
 - **目标**：`222.243.213.67`（11 个开放端口）
